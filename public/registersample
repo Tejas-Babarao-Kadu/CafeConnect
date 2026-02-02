@@ -1,0 +1,32 @@
+ user 
+
+{
+  "name": "tejas",
+  "password": "Password123!",
+  "phoneNumber": "9876543210",
+  "email": "tejasbkadu@gmail.com",
+  "addresses": [
+    {
+      "type": "normal",
+      "street": "MG Road",
+      "area": "Central",
+      "houseNumber": 123,
+      "landmark": "Near Park"
+    }
+  ]
+}
+
+
+
+
+{
+  "otp": ""
+
+}
+
+
+{
+  "name": "tejas",
+  "password": "Password123!",
+  "email": "tejasbkadu@gmail.com"
+}
